@@ -1082,7 +1082,7 @@ describe('データ処理定義申請登録 API', () => {
             '{name:ストアカタログ,description:null,type:null,callerActorCode:1000438,approvalActorCode:1000438,approver:tongulltest00002,approvalAt:2022-05-11T11:54:54.619+0900,comment:null,status:1,registerActorCode:1000438,register:tongulltest00002,registAt:2022-05-11T11:54:54.199+0900,ns:null,catalog:[{type:1,catalogCode:null,comment:null,template:{catalogItem:{ns:catalog/ext/aaa-healthcare-consortium/actor/wf/actor_1000438/store,name:テスト金,_code:{_value:1001665,_ver:1},inherit:{_value:44,_ver:1},description:N区総合病院が蓄積可能なデータ定義です。},attribute:null,inner:null,template:{prop:null,value:[{key:_code,value:null},{key:store,value:[{key:id,value:180b10a7254319}]}]}}}],appendix:[],attribute:null}',
             1000001,
             1000010,
-            '2025-12-31 23:59:59.000',
+            '2099-12-31 23:59:59.000',
             true,
             false, 'test_user', NOW(), 'test_user', NOW()
         ),
@@ -1090,7 +1090,7 @@ describe('データ処理定義申請登録 API', () => {
             '{name:ストアカタログ,description:null,type:null,callerActorCode:1000438,approvalActorCode:1000438,approver:tongulltest00002,approvalAt:2022-05-11T11:54:54.619+0900,comment:null,status:1,registerActorCode:1000438,register:tongulltest00002,registAt:2022-05-11T11:54:54.199+0900,ns:null,catalog:[{type:1,catalogCode:null,comment:null,template:{catalogItem:{ns:catalog/ext/aaa-healthcare-consortium/actor/wf/actor_1000438/store,name:テスト金,_code:{_value:1001665,_ver:1},inherit:{_value:44,_ver:1},description:N区総合病院が蓄積可能なデータ定義です。},attribute:null,inner:null,template:{prop:null,value:[{key:_code,value:null},{key:store,value:[{key:id,value:180b10a7254319}]}]}}}],appendix:[],attribute:null}',
             1000436,
             1000010,
-            '2025-12-31 23:59:59.000',
+            '2099-12-31 23:59:59.000',
             false,
             false, 'test_user', NOW(), 'test_user', NOW()
         ),
@@ -1098,7 +1098,7 @@ describe('データ処理定義申請登録 API', () => {
             '{name:ストアカタログ,description:null,type:null,callerActorCode:1000438,approvalActorCode:1000438,approver:tongulltest00002,approvalAt:2022-05-11T11:54:54.619+0900,comment:null,status:1,registerActorCode:1000438,register:tongulltest00002,registAt:2022-05-11T11:54:54.199+0900,ns:null,catalog:[{type:1,catalogCode:null,comment:null,template:{catalogItem:{ns:catalog/ext/aaa-healthcare-consortium/actor/wf/actor_1000438/store,name:テスト金,_code:{_value:1001665,_ver:1},inherit:{_value:44,_ver:1},description:N区総合病院が蓄積可能なデータ定義です。},attribute:null,inner:null,template:{prop:null,value:[{key:_code,value:null},{key:store,value:[{key:id,value:180b10a7254319}]}]}}}],appendix:[],attribute:null}',
             1000001,
             1000010,
-            '2025-12-31 23:59:59.000',
+            '2099-12-31 23:59:59.000',
             true,
             false, 'test_user', NOW(), 'test_user', NOW()
         ),
@@ -1106,7 +1106,7 @@ describe('データ処理定義申請登録 API', () => {
             '{name:シェアカタログ,description:null,type:null,callerActorCode:1000438,approvalActorCode:1000438,approver:tongulltest00002,approvalAt:2022-05-11T11:54:54.619+0900,comment:null,status:1,registerActorCode:1000438,register:tongulltest00002,registAt:2022-05-11T11:54:54.199+0900,ns:null,catalog:[{type:1,catalogCode:null,comment:null,template:{catalogItem:{ns:catalog/ext/aaa-healthcare-consortium/actor/wf/actor_1000438/store,name:テスト金,_code:{_value:1001665,_ver:1},inherit:{_value:44,_ver:1},description:N区総合病院が蓄積可能なデータ定義です。},attribute:null,inner:null,template:{prop:null,value:[{key:_code,value:null},{key:store,value:[{key:id,value:180b10a7254319}]}]}}}],appendix:[],attribute:null}',
             1000001,
             1000010,
-            '2025-12-31 23:59:59.000',
+            '2099-12-31 23:59:59.000',
             true,
             false, 'test_user', NOW(), 'test_user', NOW()
         ),
@@ -1114,7 +1114,7 @@ describe('データ処理定義申請登録 API', () => {
             '{name:シェアカタログ,description:null,type:null,callerActorCode:1000438,approvalActorCode:1000438,approver:tongulltest00002,approvalAt:2022-05-11T11:54:54.619+0900,comment:null,status:1,registerActorCode:1000438,register:tongulltest00002,registAt:2022-05-11T11:54:54.199+0900,ns:null,catalog:[{type:1,catalogCode:null,comment:null,template:{catalogItem:{ns:catalog/ext/aaa-healthcare-consortium/actor/wf/actor_1000438/store,name:テスト金,_code:{_value:1001665,_ver:1},inherit:{_value:44,_ver:1},description:N区総合病院が蓄積可能なデータ定義です。},attribute:null,inner:null,template:{prop:null,value:[{key:_code,value:null},{key:store,value:[{key:id,value:180b10a7254319}]}]}}}],appendix:[],attribute:null}',
             1000001,
             1000010,
-            '2025-12-31 23:59:59.000',
+            '2099-12-31 23:59:59.000',
             true,
             false, 'test_user', NOW(), 'test_user', NOW()
         ),
@@ -1122,7 +1122,7 @@ describe('データ処理定義申請登録 API', () => {
             '{name:ストアカタログ,description:null,type:null,callerActorCode:1000438,approvalActorCode:1000438,approver:tongulltest00002,approvalAt:2022-05-11T11:54:54.619+0900,comment:null,status:1,registerActorCode:1000438,register:tongulltest00002,registAt:2022-05-11T11:54:54.199+0900,ns:null,catalog:[{type:1,catalogCode:null,comment:null,template:{catalogItem:{ns:catalog/ext/aaa-healthcare-consortium/actor/wf/actor_1000438/store,name:テスト金,_code:{_value:1001665,_ver:1},inherit:{_value:44,_ver:1},description:N区総合病院が蓄積可能なデータ定義です。},attribute:null,inner:null,template:{prop:null,value:[{key:_code,value:null},{key:store,value:[{key:id,value:180b10a7254319}]}]}}}],appendix:[],attribute:null}',
             1000001,
             1000010,
-            '2025-12-31 23:59:59.000',
+            '2099-12-31 23:59:59.000',
             true,
             false, 'test_user', NOW(), 'test_user', NOW()
         );

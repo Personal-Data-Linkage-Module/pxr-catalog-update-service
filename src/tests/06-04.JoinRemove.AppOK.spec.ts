@@ -604,7 +604,7 @@ describe('CatalogUpdate API', () => {
                   1000006, 1,
                   1000003, 1,
                   1000006, 1,
-                  '2025-12-31 23:59:59.999', 2, false,
+                  '2099-12-31 23:59:59.999', 2, false,
                   false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.join_approval_manage

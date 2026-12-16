@@ -649,7 +649,7 @@ describe('CatalogUpdate API', () => {
               1000117, 1,
               1000003, 1,
               1000117, 1,
-              '2025-12-31 23:59:59.999', 2, true,
+              '2099-12-31 23:59:59.999', 2, true,
               false, 'test_user', NOW(), 'test_user', NOW()
             );
         `);

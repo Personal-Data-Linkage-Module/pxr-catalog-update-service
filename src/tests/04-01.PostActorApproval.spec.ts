@@ -2625,7 +2625,7 @@ describe('CatalogUpdate API', () => {
                 (
                     1, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": {"_value": null,"_ver": null},"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, false,
+                    '2099-12-31 23:59:59.999', 1, false,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -2681,7 +2681,7 @@ describe('CatalogUpdate API', () => {
                 (
                     2, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": {"_value": null,"_ver": null},"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, false,
+                    '2099-12-31 23:59:59.999', 1, false,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -2738,7 +2738,7 @@ describe('CatalogUpdate API', () => {
                 (
                     3, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": {"_value": null,"_ver": null},"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, false,
+                    '2099-12-31 23:59:59.999', 1, false,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -2792,7 +2792,7 @@ describe('CatalogUpdate API', () => {
                 (
                     4, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, false,
+                    '2099-12-31 23:59:59.999', 1, false,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -2846,7 +2846,7 @@ describe('CatalogUpdate API', () => {
                 (
                     5, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, false,
+                    '2099-12-31 23:59:59.999', 1, false,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -2900,7 +2900,7 @@ describe('CatalogUpdate API', () => {
                 (
                     6, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, false,
+                    '2099-12-31 23:59:59.999', 1, false,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -2954,7 +2954,7 @@ describe('CatalogUpdate API', () => {
                 (
                     8, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": {"_value": null,"_ver": null},"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, false,
+                    '2099-12-31 23:59:59.999', 1, false,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -3064,7 +3064,7 @@ describe('CatalogUpdate API', () => {
                 (
                     7, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": {"_value": null,"_ver": null},"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, false,
+                    '2099-12-31 23:59:59.999', 1, false,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
