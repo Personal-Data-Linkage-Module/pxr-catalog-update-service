@@ -813,7 +813,7 @@ describe('CatalogUpdate API', () => {
                 1000109, 1,
                 1000002, 1,
                 1000010, 1,
-                '2025-12-31 23:59:59.000', 1, null,
+                '2099-12-31 23:59:59.000', 1, null,
                 false, 'test_user', NOW(), 'test_user', NOW()
             ),
             (
@@ -891,7 +891,7 @@ describe('CatalogUpdate API', () => {
             expect(response.body[0].applicantActor._value).toBe(1000002);
             expect(response.body[0].applicantActor._ver).toBe(1);
             expect(response.body[0].requestComment).toBe(null);
-            expect(response.body[0].expireAt).toBe('2025-12-31T23:59:59.000+0900');
+            expect(response.body[0].expireAt).toBe('2099-12-31T23:59:59.000+0900');
             expect(response.body[0].status).toBe(0);
             expect(response.body[0].comment).toBe(null);
             expect(response.body[0].approvar).toBe('loginid');
@@ -926,7 +926,7 @@ describe('CatalogUpdate API', () => {
             expect(response.body[0].applicantActor._value).toBe(1000002);
             expect(response.body[0].applicantActor._ver).toBe(1);
             expect(response.body[0].requestComment).toBe(null);
-            expect(response.body[0].expireAt).toBe('2025-12-31T23:59:59.000+0900');
+            expect(response.body[0].expireAt).toBe('2099-12-31T23:59:59.000+0900');
             expect(response.body[0].status).toBe(0);
             expect(response.body[0].comment).toBe(null);
             expect(response.body[0].approvar).toBe('loginid');
@@ -949,7 +949,7 @@ describe('CatalogUpdate API', () => {
             expect(response.body[0].applicantActor._value).toBe(1000002);
             expect(response.body[0].applicantActor._ver).toBe(1);
             expect(response.body[0].requestComment).toBe(null);
-            expect(response.body[0].expireAt).toBe('2025-12-31T23:59:59.000+0900');
+            expect(response.body[0].expireAt).toBe('2099-12-31T23:59:59.000+0900');
             expect(response.body[0].status).toBe(0);
             expect(response.body[0].comment).toBe(null);
             expect(response.body[0].approvar).toBe('loginid');
@@ -984,7 +984,7 @@ describe('CatalogUpdate API', () => {
             expect(response.body[0].applicantActor._value).toBe(1000002);
             expect(response.body[0].applicantActor._ver).toBe(1);
             expect(response.body[0].requestComment).toBe(null);
-            expect(response.body[0].expireAt).toBe('2025-12-31T23:59:59.000+0900');
+            expect(response.body[0].expireAt).toBe('2099-12-31T23:59:59.000+0900');
             expect(response.body[0].status).toBe(0);
             expect(response.body[0].comment).toBe(null);
             expect(response.body[0].approvar).toBe('loginid');
@@ -1007,7 +1007,7 @@ describe('CatalogUpdate API', () => {
             expect(response.body[0].applicantActor._value).toBe(1000002);
             expect(response.body[0].applicantActor._ver).toBe(1);
             expect(response.body[0].requestComment).toBe(null);
-            expect(response.body[0].expireAt).toBe('2025-12-31T23:59:59.000+0900');
+            expect(response.body[0].expireAt).toBe('2099-12-31T23:59:59.000+0900');
             expect(response.body[0].status).toBe(0);
             expect(response.body[0].comment).toBe(null);
             expect(response.body[0].approvar).toBe('loginid');

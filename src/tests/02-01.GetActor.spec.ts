@@ -1521,19 +1521,19 @@ describe('CatalogUpdate API', () => {
                 (
                     1, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
                     2, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, null, true, '{"actorCode": 1000300, "serialNo": "xxxxxxx", "fingerPrint": "xx:xx:xx:xx"}',
+                    '2099-12-31 23:59:59.999', 1, null, true, '{"actorCode": 1000300, "serialNo": "xxxxxxx", "fingerPrint": "xx:xx:xx:xx"}',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
                     3, 1000300, 1, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/r","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
@@ -1596,19 +1596,19 @@ describe('CatalogUpdate API', () => {
                 (
                     1, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
                     2, NULL, NULL, 1000114, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, null, true, '{"actorCode": 1000300, "serialNo": "xxxxxxx", "fingerPrint": "xx:xx:xx:xx"}',
+                    '2099-12-31 23:59:59.999', 1, null, true, '{"actorCode": 1000300, "serialNo": "xxxxxxx", "fingerPrint": "xx:xx:xx:xx"}',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
                     3, 1000300, 1, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/r","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
@@ -1671,19 +1671,19 @@ describe('CatalogUpdate API', () => {
                 (
                     1, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
                     2, NULL, NULL, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/region-root","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, null, true, '{"actorCode": 1000300, "serialNo": "xxxxxxx", "fingerPrint": "xx:xx:xx:xx"}',
+                    '2099-12-31 23:59:59.999', 1, null, true, '{"actorCode": 1000300, "serialNo": "xxxxxxx", "fingerPrint": "xx:xx:xx:xx"}',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
                     3, 1000300, 1, 1000113, 1,
                     '{"catalogItem": {"ns": "catalog/ext/test-org/actor/r","name": "領域運営サービスプロバイダー","description": "領域運営サービスプロバイダーの定義です。","_code": null,"inherit": {"_value": 50,"_ver": 1}},"template": {"prop": null,"value": null},"inner": null,"attribute": null}',
-                    '2025-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 1, '2020-06-01 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
@@ -1789,7 +1789,7 @@ describe('CatalogUpdate API', () => {
                 (
                     5, 1000002, 1, 1000111, 1,
                     NULL,
-                    '2025-12-31 23:59:59.999', 2, '2020-06-01 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 2, '2020-06-01 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 ),
                 (
@@ -1801,7 +1801,7 @@ describe('CatalogUpdate API', () => {
                 (
                     7, 1000002, 1, 1000111, 1,
                     NULL,
-                    '2025-12-31 23:59:59.999', 2, '2020-06-01 23:59:59.999', false, '{"key": "value"}',
+                    '2099-12-31 23:59:59.999', 2, '2020-06-01 23:59:59.999', false, '{"key": "value"}',
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -1907,7 +1907,7 @@ describe('CatalogUpdate API', () => {
                 (
                     8, 1000004, 1, 1000112, 1,
                     NULL,
-                    '2025-12-31 23:59:59.999', 2, '2020-12-10 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 2, '2020-12-10 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -1973,7 +1973,7 @@ describe('CatalogUpdate API', () => {
                 (
                     9, 1000117, 1, 1000115, 1,
                     NULL,
-                    '2025-12-31 23:59:59.999', 2, '2020-12-10 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 2, '2020-12-10 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage
@@ -2039,7 +2039,7 @@ describe('CatalogUpdate API', () => {
                 (
                     10, 1000070, 1, 1000113, 1,
                     NULL,
-                    '2025-12-31 23:59:59.999', 2, '2020-12-10 23:59:59.999', false, NULL,
+                    '2099-12-31 23:59:59.999', 2, '2020-12-10 23:59:59.999', false, NULL,
                     false, 'test_user', NOW(), 'test_user', NOW()
                 );
                 INSERT INTO pxr_catalog_update.actor_approval_manage

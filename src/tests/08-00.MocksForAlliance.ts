@@ -31,14 +31,14 @@ export async function initialRecords () {
     SELECT setval('pxr_catalog_update.alliance_approval_manage_id_seq', 1);
     SELECT setval('pxr_catalog_update.alliance_manage_id_seq', 1);
     INSERT INTO pxr_catalog_update.alliance_manage VALUES
-    (2, 1000020, 1, null, null, 1000002, 1, 1000002, 1, '2025-04-02 00:00:00', 1, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
-    (3, 1000020, 1, 1000114, 1, null, null, 1000114, 1, '2025-04-02 00:00:00', 1, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
-    (4, 1000020, 1, null, null, 1000002, 1, 1000020, 1, '2025-04-02 00:00:00', 1, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
-    (5, 1000020, 1, 1000114, 1, null, null, 1000020, 1, '2025-04-02 00:00:00', 1, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
-    (6, 1000020, 1, null, null, 1000002, 1, 1000002, 1, '2025-04-02 00:00:00', 2, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
-    (7, 1000020, 1, 1000114, 1, null, null, 1000114, 1, '2025-04-02 00:00:00', 2, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
-    (8, 1000020, 1, null, null, 1000002, 1, 1000020, 1, '2025-04-02 00:00:00', 2, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
-    (9, 1000020, 1, 1000114, 1, null, null, 1000020, 1, '2025-04-02 00:00:00', 2, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now());
+    (2, 1000020, 1, null, null, 1000002, 1, 1000002, 1, '2099-04-02 00:00:00', 1, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
+    (3, 1000020, 1, 1000114, 1, null, null, 1000114, 1, '2099-04-02 00:00:00', 1, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
+    (4, 1000020, 1, null, null, 1000002, 1, 1000020, 1, '2099-04-02 00:00:00', 1, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
+    (5, 1000020, 1, 1000114, 1, null, null, 1000020, 1, '2099-04-02 00:00:00', 1, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
+    (6, 1000020, 1, null, null, 1000002, 1, 1000002, 1, '2099-04-02 00:00:00', 2, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
+    (7, 1000020, 1, 1000114, 1, null, null, 1000114, 1, '2099-04-02 00:00:00', 2, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
+    (8, 1000020, 1, null, null, 1000002, 1, 1000020, 1, '2099-04-02 00:00:00', 2, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now()),
+    (9, 1000020, 1, 1000114, 1, null, null, 1000020, 1, '2099-04-02 00:00:00', 2, '2020-04-02 00:00:00', false, false, 'user01', now(), 'user01', now());
 
     INSERT INTO pxr_catalog_update.alliance_approval_manage VALUES
     (2, 2, 'MPK24POr', 0, null, 1000020, 1, null, null, false, 'user01', now(), 'user01', now()),
